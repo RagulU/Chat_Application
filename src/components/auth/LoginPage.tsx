@@ -341,7 +341,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       maxWidthClass={activeTab === 'qr-register' && regQrData ? 'max-w-3xl' : 'max-w-lg'}
     >
       {/* Wi-Fi Mobile Access Banner */}
-      <div className="mb-3.5 px-3.5 py-2.5 rounded-xl bg-[#F4EFE6] dark:bg-[#181D1A] border border-[#DFCBB5] dark:border-[#2B332E] text-[11px] text-[#524436] dark:text-[#C8C3BA] flex items-center justify-between gap-2 shadow-2xs flex-wrap">
+      {/*<div className="mb-3.5 px-3.5 py-2.5 rounded-xl bg-[#F4EFE6] dark:bg-[#181D1A] border border-[#DFCBB5] dark:border-[#2B332E] text-[11px] text-[#524436] dark:text-[#C8C3BA] flex items-center justify-between gap-2 shadow-2xs flex-wrap">
         <div className="flex items-center gap-2 min-w-0">
           <Wifi className="w-3.5 h-3.5 text-[#226144] dark:text-emerald-400 shrink-0" />
           <span className="font-semibold">Same Wi-Fi QR Access:</span>
@@ -350,7 +350,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({
         <span className="text-[10px] px-2 py-0.5 rounded-full bg-[#EAF3ED] dark:bg-[#1F3A2B] text-[#226144] dark:text-emerald-300 border border-[#CFE4D7] dark:border-[#2C523D] font-bold">
           FIDO2 / ECDSA
         </span>
-      </div>
+      </div> */}
 
       {/* Main Card */}
       <div className="bg-[#FCFAF6] dark:bg-[#181D1A] border border-[#E6DFD3] dark:border-[#2B332E] rounded-2xl shadow-xl overflow-hidden">
